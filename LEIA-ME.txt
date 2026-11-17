@@ -1,0 +1,24 @@
+CONECTA SABER — ESTRUTURA INICIAL
+
+Parte de Henrique: 6 páginas HTML, organização dos arquivos e navegação entre todas as páginas.
+
+COMO ABRIR:
+1. Extraia o ZIP.
+2. No VS Code: File > Open Folder > selecione a pasta conecta-saber.
+3. Abra index.html e clique em Go Live (extensão Live Server).
+4. Teste todos os links do menu e o retorno para Início.
+
+DIVISÃO SUGERIDA (a confirmar com o grupo):
+Henrique: HTML, navegação e integração.
+Rafael: revisão e aprofundamento dos conteúdos e fontes.
+Eduarda: identidade visual/CSS e JavaScript, com apoio dos demais.
+
+PENDÊNCIAS:
+- Definir conteúdo final, fontes oficiais, imagens e logo.
+- Concluir CSS visual e responsividade.
+- Implementar simulação interativa.
+- Implementar formulário e mensagem via WhatsApp (número a definir).
+- Conferir com o professor a exigência de hierarquia de páginas.
+- Testar navegação, acessibilidade e requisitos antes de entregar.
+
+OBSERVAÇÃO: CSS contém apenas um estilo provisório para facilitar a visualização. JS ainda não tem funcionalidades.
